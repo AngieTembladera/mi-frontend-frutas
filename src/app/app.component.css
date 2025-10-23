@@ -1,0 +1,8 @@
+.container { max-width: 900px; margin: 40px auto; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,0.08); }
+h1 { text-align: center; margin-bottom: 20px; }
+.form-group { margin-bottom: 12px; }
+input { width: 100%; padding: 8px; border-radius: 6px; border: 1px solid #ccc; }
+button { background: #4caf50; color: white; border: none; padding: 8px 12px; border-radius: 6px; cursor: pointer; margin-right: 6px; }
+table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+th { background: #4caf50; color: white; padding: 8px; }
+td { padding: 8px; border-bottom: 1px solid #eee; }
